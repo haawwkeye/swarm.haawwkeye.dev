@@ -48,8 +48,17 @@ class ScheduleEvent {
 		} else if (lowerTitle.includes("secretneuroaccount")) {
 			//isSecret = true;
 			override = "secretneuroaccount";
-			let section = this.fullTitle.split(")");
-			section = section[section.length - 1];
+			let section = this.fullTitle.split("(on");
+			
+			if (section[0] == "") {
+				section = section[1].split(")")
+				section = section[section.length - 1];
+			} else {
+				let ending = section[1].split(")")
+				ending = ending[ending.length - 1];
+				section = `${section[0].trim()} ${ending.trim()}`
+			}
+
 			// TODO: Figure out a better way to get the title, I assume this is fine for now but if the format changes I'll have to change this as well
 			if (section !== undefined)
 			{
