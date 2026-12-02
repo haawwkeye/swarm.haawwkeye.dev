@@ -150,7 +150,7 @@
             "description": {
                 "plain": ""
             },
-            "end": "Fri, 04 Dec 2026 19:00:00 GMT",
+            "end": "Fri, 04 Dec 2026 18:30:00 GMT",
             "floating": false,
             "id": "1796401800000",
             "lastModified": null,
@@ -276,6 +276,62 @@
             "start": "Mon, 07 Dec 2026 19:00:00 GMT",
             "status": null,
             "summary": "Dev Stream",
+            "timezone": null,
+            "transparency": null,
+            "url": "https://twitch.tv/vedal987",
+            "x": []
+        },
+        {
+            "alarms": [
+                {
+                    "attach": null,
+                    "attendees": [],
+                    "description": null,
+                    "interval": null,
+                    "relatesTo": null,
+                    "repeat": null,
+                    "summary": null,
+                    "trigger": 900,
+                    "type": "audio",
+                    "x": []
+                },
+                {
+                    "attach": null,
+                    "attendees": [],
+                    "description": null,
+                    "interval": null,
+                    "relatesTo": null,
+                    "repeat": null,
+                    "summary": null,
+                    "trigger": 120,
+                    "type": "audio",
+                    "x": []
+                }
+            ],
+            "allDay": false,
+            "attachments": [],
+            "attendees": [],
+            "busystatus": null,
+            "categories": [],
+            "class": null,
+            "created": null,
+            "description": {
+                "plain": ""
+            },
+            "end": "Sat, 19 Dec 2026 22:00:00 GMT",
+            "floating": false,
+            "id": "1797706800000",
+            "lastModified": null,
+            "location": null,
+            "organizer": null,
+            "priority": null,
+            "recurrenceId": null,
+            "repeating": null,
+            "sequence": 0,
+            "stamp": "Sat, 19 Dec 2026 19:00:00 GMT",
+            "start": "Sat, 19 Dec 2026 19:00:00 GMT",
+            "status": null,
+            "summary": "Neuro & Evil: The Live Concert",
             "timezone": null,
             "transparency": null,
             "url": "https://twitch.tv/vedal987",
